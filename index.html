@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unterwegs – Wohnmobil-Reisetagebuch</title>
+<meta name="description" content="Reisetagebuch fürs Wohnmobil: Tage mit Wetter, Text und Fotos, Stell- und Campingplätze mit Bewertungen, Kosten und PDF-Export.">
+<meta name="theme-color" content="#0f4c5c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Unterwegs">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <button id="back" class="iconbtn" aria-label="Zurück" hidden>
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <h1 id="title">Unterwegs</h1>
+  <button id="menu" class="iconbtn" aria-label="Einstellungen und Datensicherung">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+  </button>
+</header>
+<nav class="tabs" id="tabs" hidden>
+  <a href="#/" data-tab="trips">Reisen</a>
+  <a href="#/places" data-tab="places">Plätze</a>
+  <a href="#/map" data-tab="map">Karte</a>
+</nav>
+<main id="view"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="cam" accept="image/*" capture="environment" hidden>
+<input type="file" id="gal" accept="image/*" multiple hidden>
+<input type="file" id="imp" accept="application/json,.json" hidden>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/exifr.lite.umd.js"></script>
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
